@@ -1,0 +1,41 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PersonnummerApp.Views.MainWindow"
+        Title="PersonnummerApp" Width="400" Height="350">
+    <StackPanel Margin="10">
+        <!-- Förnamn -->
+        <Border BorderThickness="1" BorderBrush="Gray" Background="#8B0000" Padding="2" Margin="5">
+            <TextBlock Text="Förnamn:" Foreground="White" />
+        </Border>
+        <TextBox Name="FörnamnInput" Margin="5" />
+
+        <!-- Efternamn  -->
+        <Border BorderThickness="1" BorderBrush="Gray" Background="#8B0000" Padding="2" Margin="5">
+            <TextBlock Text="Efternamn:" Foreground="White" />
+        </Border>
+        <TextBox Name="EfternamnInput" Margin="5" />
+
+        <!-- Personnummer -->
+        <Border BorderThickness="1" BorderBrush="Gray" Background="#8B0000" Padding="2" Margin="5">
+            <TextBlock Text="Personnummer:" Foreground="White" />
+        </Border>
+        <TextBox Name="PersonnummerInput" Margin="5" />
+
+        <!-- Kontrollera knappen -->
+        <Button Content="Kontrollera" Click="OnKontrolleraClick" Margin="5">
+            <Button.Background>
+                <SolidColorBrush Color="#8B0000" />
+            </Button.Background>
+        </Button>
+
+        <!-- Avsluta knappen -->
+        <Button Content="Avsluta" Click="OnAvslutaClick" Margin="5">
+            <Button.Background>
+                <SolidColorBrush Color="#8B0000" />
+            </Button.Background>
+        </Button>
+
+        <!-- Resultat -->
+        <TextBlock Name="ResultatText" TextWrapping="Wrap" Margin="10,5,0,0" />
+    </StackPanel>
+</Window>
